@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10100f">
+<meta name="description" content="Murat Dilli Nakliyat ödeme bilgileri: Garanti BBVA ve QNB Finansbank alıcı adları, IBAN kopyalama ve QR kod. OSYAM NFC.">
+<meta property="og:title" content="Murat Dilli Nakliyat | OSYAM NFC">
+<meta property="og:description" content="Havale, EFT ve FAST için banka hesap bilgileri.">
+<meta property="og:type" content="website">
+<title>Murat Dilli Nakliyat — OSYAM NFC Ödeme Noktası</title>
+<style>
+:root{color-scheme:dark;--bg:#0d0e0e;--panel:#181919;--line:#38342e;--gold:#dec69a;--gold-ink:#20190d;--text:#f5f3ed;--muted:#b8b3a9;--soft:#969087}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:0;color:var(--text);font-family:"Plus Jakarta Sans","Segoe UI",Arial,sans-serif;background:radial-gradient(ellipse 900px 620px at 50% -180px,#53463388,transparent 76%),radial-gradient(ellipse at 0 55%,#29251c44,transparent 42%),var(--bg);font-size:15px;line-height:1.5}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:2px solid #f6dfaa;outline-offset:4px}
+button:disabled{cursor:default;opacity:.8}
+.icon{width:20px;height:20px;flex:0 0 auto}
+.shell{width:min(100% - 32px,1000px);margin-inline:auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0}
+.brand-lockup{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-lockup>svg{width:83px;height:auto;flex-shrink:0}
+.brand-divider{display:none;width:1px;height:28px;background:#5a5040}
+.brand-text{display:none;font-size:10px;letter-spacing:.10em;text-transform:uppercase;color:var(--muted)}
+.nfc-badge{display:inline-flex;align-items:center;gap:7px;border:1px solid #6f6046;border-radius:100px;padding:8px 11px;color:#f0d8ac;font-size:11px;font-weight:700;letter-spacing:.09em;white-space:nowrap}
+.nfc-badge .icon{width:18px;height:18px}
+.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #796446;border-radius:26px;padding:24px 20px;text-align:center;background:linear-gradient(130deg,#29261f 0,#171916 50%,#151615 100%);box-shadow:0 16px 55px #0005,inset 0 1px #ffffff13}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:repeating-linear-gradient(128deg,transparent 0 14px,#efcf8920 15px,transparent 16px 30px);mask-image:linear-gradient(90deg,transparent 28%,#000 105%);opacity:.38;pointer-events:none}
+.hero:after{content:"";position:absolute;z-index:-1;right:-140px;top:-260px;width:500px;height:500px;border:1px solid #b5985744;border-radius:50%;box-shadow:0 0 0 28px #b5985710,0 0 0 56px #b5985709,0 0 0 84px #b5985708;pointer-events:none}
+.brand-plaque{background:linear-gradient(145deg,#fff,#f6f1e8);border:1px solid #fff;border-radius:18px;max-width:260px;margin:0 auto 22px;padding:12px;box-shadow:0 12px 30px #0005,0 0 0 4px #d2b5771b;aspect-ratio:1/1;display:grid;place-items:center}
+.brand-plaque img,.brand-plaque svg{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
+.eyebrow{display:flex;align-items:center;justify-content:center;gap:7px;margin:0 0 10px;font-size:10px;font-weight:800;letter-spacing:.17em;color:var(--gold);text-transform:uppercase}
+.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px #e8cc7b88}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(30px,5.2vw,48px);line-height:1.08;letter-spacing:-.045em;margin:0 0 12px;color:#fff8eb}
+.pay-types{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:17px}
+.pay-types span{color:#e4d5ba;border:1px solid #74654d75;background:#211e1770;border-radius:6px;padding:3px 10px;font-size:10px;letter-spacing:.10em;font-weight:700}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:27px 0 13px}
+.kicker{color:var(--gold);font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:800;margin:0 0 3px}
+h2{font-size:21px;line-height:1.2;letter-spacing:-.04em;margin:0}
+.count{font-size:11px;letter-spacing:.07em;color:var(--muted);white-space:nowrap}
+.accounts{display:grid;gap:14px}
+.account{min-width:0;position:relative;padding:17px;border-radius:23px;border:1px solid #46413a;box-shadow:0 15px 36px #0004,inset 0 1px #ffffff0c;background:linear-gradient(135deg,#222321,#171817 46%,#1b1b19)}
+.account:before{content:"";height:1px;width:62%;position:absolute;top:-1px;left:18px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.garanti{--accent:#5ec49c;--bank-bg:#1b332b}
+.finans{--accent:#e5bd62;--bank-bg:#3a3020}
+.bank-top{display:flex;align-items:center;gap:12px;margin-bottom:18px;min-width:0}
+.bank-symbol{display:grid;place-items:center;width:43px;height:43px;flex-shrink:0;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:12px;background:var(--bank-bg);color:var(--accent)}
+.bank-symbol .icon{width:25px;height:25px}
+.bank-name{min-width:0;flex:1}
+.bank-name h3{font-size:18px;line-height:1.17;margin:0 0 3px;letter-spacing:-.025em;overflow-wrap:anywhere}
+.bank-name>span{font-size:11px;color:var(--muted)}
+.index{border:1px solid #575047;border-radius:9px;padding:4px 8px;color:#c8bdab;font-size:11px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.fields{display:grid;gap:12px}
+.field{min-width:0;padding:15px;border:1px solid #37352f;background:#101111;border-radius:15px}
+.field-label{font-size:10px;font-weight:750;letter-spacing:.12em;color:#bfb7aa}
+.recipient{display:block;width:100%;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;text-overflow:clip;overflow:visible;font-size:clamp(17px,4.5vw,20px);font-weight:750;line-height:1.35;letter-spacing:.005em;color:#fff9ed;margin:7px 0 13px;user-select:all}
+.iban-field{border-color:#796347;background:linear-gradient(135deg,#252118,#151613)}
+.iban-field .field-label{color:var(--gold)}
+.iban{display:flex;flex-wrap:wrap;gap:3px 7px;font-family:Consolas,"Courier New",monospace;font-weight:700;font-size:clamp(15px,4vw,19px);line-height:1.3;color:#f4dfb5;margin:9px 0 15px;user-select:all}
+.iban span{white-space:nowrap}
+.btn{border:1px solid transparent;border-radius:10px;width:100%;min-height:46px;display:flex;justify-content:center;align-items:center;gap:9px;font-weight:750;font-size:13px;transition:transform .15s,filter .18s,background .18s}
+.btn .icon{height:17px;width:17px}
+.btn:active,.quick:active{transform:translateY(1px)}
+.btn:hover{filter:brightness(1.12)}
+.secondary{color:#efe5d1;background:#252522;border-color:#504a3e}
+.primary{color:#241c10;background:linear-gradient(135deg,#f9e5b9,#c6a365);border-color:#e8ca90;box-shadow:inset 0 1px 0 #fff8,0 4px 16px #0005}
+.actions{display:grid;grid-template-columns:1fr 1.55fr;gap:5px;margin-top:12px}
+.quick{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:7px 4px;background:none;color:#d1c8b8;border:1px solid transparent;border-radius:10px;font-size:11px;font-weight:650;line-height:1.2}
+.quick .icon{width:17px;height:17px;color:var(--gold)}
+.quick:hover{background:#eee1b910;border-color:#4a4438}
+.guide{display:flex;align-items:flex-start;gap:11px;padding:15px 16px;margin:17px 0 0;border:1px solid #453e32;border-radius:16px;background:#1c1b17}
+.guide>.icon{color:var(--gold);width:20px;height:20px;margin-top:2px}
+.guide p{color:#c5beaf;font-size:12px;line-height:1.6;margin:0}
+.guide strong{color:#f3e7d1;font-size:13px;display:block;margin-bottom:2px}
+footer{margin-top:30px;padding:20px 0 28px;border-top:1px solid #36332d}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:13px}
+.footer-inner p{margin:0;color:#aaa49a;font-size:11px}
+.footer-inner strong{display:block;color:#ddd3bf;font-size:12px}
+.footer-mark{font-size:10px;color:#c3b79e;letter-spacing:.12em;text-transform:uppercase}
+dialog{color:var(--text);background:#1d1d1a;border:1px solid #8e7551;border-radius:24px;width:min(400px,calc(100% - 28px));max-height:calc(100% - 28px);overflow-y:auto;padding:20px;text-align:center;box-shadow:0 24px 90px #000b}
+dialog::backdrop{background:#000c;backdrop-filter:blur(5px)}
+.dialog-top{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:15px}
+.dialog-bank{color:var(--gold);font-size:13px;font-weight:750}
+.close{background:#34322d;color:#fff;border:1px solid #655a4b;border-radius:50%;width:42px;height:42px;display:grid;place-items:center}
+dialog .recipient{font-size:18px;margin:7px auto 10px}
+dialog .qr-wrap{width:min(220px,100%);margin:14px auto;background:white;border-radius:12px;padding:6px}
+.qr-wrap svg{display:block;width:100%;height:auto;border-radius:8px}
+.dialog-iban{color:var(--gold);font-size:14px;overflow-wrap:anywhere;margin:10px 0;font-family:Consolas,monospace}
+.dialog-description{color:#c9c0b1;font-size:12px;margin:0}
+#toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;z-index:10;pointer-events:none;max-width:calc(100% - 24px);width:max-content;display:flex;align-items:center;gap:9px;background:#f1ddb4;color:#20190e;padding:13px 17px;border:1px solid #ffeac1;border-radius:14px;box-shadow:0 10px 40px #0008;font-size:13px;font-weight:700;transition:opacity .22s,transform .22s;overflow-wrap:anywhere}
+#toast.visible{opacity:1;transform:translate(-50%,0)}
+@media(min-width:600px){.shell{width:min(100% - 64px,1000px)}.topbar{padding:24px 0}.brand-lockup>svg{width:100px}.brand-divider,.brand-text{display:block}.hero{display:grid;grid-template-columns:0.8fr 1.2fr;gap:36px;align-items:center;text-align:left;padding:36px}.brand-plaque{margin:0;width:100%;max-width:300px;padding:14px}.eyebrow,.pay-types{justify-content:flex-start}.section-head{margin-top:32px}.account{padding:20px}.recipient{font-size:19px}.iban{font-size:18px}.quick{font-size:12px}}
+@media(min-width:760px){.accounts{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.bank-name h3{font-size:21px}.hero{padding:42px 48px}.section-head h2{font-size:25px}.field{padding:17px}.recipient{min-height:51px}.iban{min-height:45px}.bank-top{margin-bottom:20px}}
+@media(max-width:350px){.shell{width:calc(100% - 22px)}.account{padding:12px}.field{padding:12px}.nfc-badge{font-size:10px}.quick{font-size:10px}.hero{padding:22px 15px}.iban{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,main,section,.accounts,.account,.fields,.field{min-width:0}
+.full-name,.full-name span,#qr-name,.iban,.iban span,#qr-iban{
+  max-width:100%;min-width:0;max-height:none!important;height:auto!important;
+  white-space:normal!important;overflow:visible!important;text-overflow:clip!important;
+  -webkit-line-clamp:unset!important;line-clamp:unset!important;
+  overflow-wrap:anywhere;word-break:normal;
+}
+.full-name,.full-name span,#qr-name{font-weight:750}
+.full-name{display:block!important}
+.iban span{white-space:nowrap!important}
+@media (max-width:759px){
+  .shell{width:calc(100% - 24px);max-width:540px}
+  .topbar{padding-block:15px;gap:8px}
+  .hero{padding:22px 16px;border-radius:21px}
+  .brand-plaque{max-width:230px;margin-bottom:17px}
+  .accounts{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+  .account{padding:14px;border-radius:19px}
+  .fields{grid-template-columns:minmax(0,1fr)}
+  .field{width:100%;padding:14px;border-radius:13px}
+  .full-name{display:block!important;font-size:clamp(18px,5vw,22px);line-height:1.35;letter-spacing:0;margin:8px 0 14px}
+  .full-name .given-name,.full-name .surname{display:block!important;line-height:1.35}
+  .iban{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:5px;row-gap:6px;font-size:clamp(14px,4.15vw,18px);line-height:1.4;letter-spacing:0}
+  .iban span{display:block}
+  .btn{min-height:48px;white-space:normal}
+  .quick{min-height:44px}
+  .section-head{margin-top:23px}
+  dialog{width:calc(100% - 24px);max-width:400px;padding:17px}
+}
+@media (max-width:359px){
+  .shell{width:calc(100% - 20px)}
+  .account{padding:11px}
+  .field{padding:12px}
+  .iban{font-size:14px;column-gap:4px}
+  .full-name{font-size:18px}
+}
+@media (max-width:280px){
+  .iban{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .actions{grid-template-columns:minmax(0,1fr)}
+}
+
+.hero-glimmer{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;border-radius:inherit}
+.hero-glimmer::before{content:"";position:absolute;inset:-60% -40%;background:linear-gradient(116deg,transparent 38%,rgba(240,202,132,.045) 46%,rgba(252,226,174,.11) 50%,rgba(240,202,132,.035) 54%,transparent 62%);transform:translateX(-65%);animation:osyamLightSweep 11s cubic-bezier(.45,0,.55,1) 1.4s infinite}
+.hero:after{animation:osyamOrbitGlow 9s ease-in-out infinite alternate}
+.hero,.account,.guide{animation:osyamSurfaceArrival .65s cubic-bezier(.2,.8,.2,1) both}
+.account:nth-child(1){animation-delay:.10s}
+.account:nth-child(2){animation-delay:.20s}
+.guide{animation-delay:.24s}
+.brand-plaque{position:relative;overflow:hidden}
+.brand-plaque:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(116deg,transparent 36%,#ffffffb8 50%,transparent 64%);transform:translateX(-110%);animation:osyamPlaqueGlint 1.3s ease-out .55s both}
+.nfc-badge{position:relative;box-shadow:inset 0 0 15px #dcb8700b,0 0 20px #e6bc6a08}
+.nfc-badge .icon{animation:osyamNfcSignal 3.2s ease-in-out infinite}
+.account{transition:box-shadow .3s ease,border-color .3s ease}
+.account:before{animation:osyamEdgeGlow 5.8s ease-in-out infinite alternate;transform-origin:center}
+.account:nth-child(2):before{animation-delay:1.1s}
+.primary{position:relative;isolation:isolate;overflow:hidden}
+.primary::after{content:"";position:absolute;z-index:-1;inset:-40% -10%;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#ffffffb5 50%,transparent 65%);transform:translateX(-110%);animation:osyamButtonGlint 1.25s cubic-bezier(.3,.75,.4,1) 1.05s both}
+.account:nth-child(2) .primary::after{animation-delay:1.35s}
+.btn,.quick{transition:transform .18s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease,filter .2s ease}
+.btn:active,.quick:active{transform:scale(.98)}
+.btn.is-copied,.quick.is-copied{color:#e3f4d8;background:#293b2b;border-color:#81a674;box-shadow:0 0 14px #8eb47a24;filter:none}
+.btn.is-copied .icon,.quick.is-copied .icon{color:#bde6aa;animation:osyamConfirm .36s cubic-bezier(.2,.8,.25,1) both}
+.btn.is-copied::after{animation:none;opacity:0}
+dialog[open]{animation:osyamDialogArrival .28s cubic-bezier(.2,.8,.2,1) both}
+dialog[open]::backdrop{animation:osyamBackdrop .25s ease both}
+@media(hover:hover) and (pointer:fine){
+  .account:hover{border-color:#8c7959;box-shadow:0 18px 46px #0008,0 0 22px #d1ac6a13,inset 0 1px #ffffff14}
+  .primary:not(.is-copied):hover{box-shadow:0 0 20px #eac27b48,inset 0 1px #fff8}
+  .secondary:not(.is-copied):hover,.quick:not(.is-copied):hover{border-color:#8d7452;color:#fff3da}
+}
+@keyframes osyamSurfaceArrival{from{opacity:.88;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes osyamLightSweep{0%,22%{transform:translateX(-65%)}58%,100%{transform:translateX(65%)}}
+@keyframes osyamOrbitGlow{from{opacity:.62;transform:rotate(-5deg) scale(.97)}to{opacity:1;transform:rotate(8deg) scale(1.04)}}
+@keyframes osyamPlaqueGlint{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
+@keyframes osyamButtonGlint{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
+@keyframes osyamNfcSignal{0%,100%{opacity:.76;transform:scale(.96)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes osyamEdgeGlow{from{opacity:.56;transform:scaleX(.83)}to{opacity:1;transform:scaleX(1)}}
+@keyframes osyamConfirm{0%{transform:scale(.88)}60%{transform:scale(1.16)}100%{transform:scale(1)}}
+@keyframes osyamDialogArrival{from{opacity:.65;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes osyamBackdrop{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .hero-glimmer,.brand-plaque::after,.primary::after{display:none!important}
+  .hero,.account,.guide,dialog[open]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header class="shell topbar">
+  <div class="brand-lockup"><svg class="h-7 w-auto shrink-0" width="96" height="34" viewBox="0 0 190 68" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OSYAM logosu">
+                    <defs>
+                        <linearGradient id="brushedSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#f4f4f5"/>
+                            <stop offset="30%" stop-color="#a1a1aa"/>
+                            <stop offset="55%" stop-color="#e4e4e7"/>
+                            <stop offset="80%" stop-color="#71717a"/>
+                            <stop offset="100%" stop-color="#d4d4d8"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M81 12 C88 6, 102 6, 109 12" stroke="url(#brushedSilver)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+                    <path d="M85 18 C90 14, 100 14, 105 18" stroke="url(#brushedSilver)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+                    <path d="M89 24 C92 21.5, 98 21.5, 101 24" stroke="url(#brushedSilver)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+                    <text x="95" y="58" text-anchor="middle" fill="url(#brushedSilver)" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="36" letter-spacing="3">OSYAM</text>
+                </svg><span class="brand-divider"></span><span class="brand-text">Teknoloji<br> &amp; Tasarım</span></div>
+  <span class="nfc-badge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8a6 6 0 0 1 0 8m4-11a10 10 0 0 1 0 14m4-17a14 14 0 0 1 0 20"/><circle cx="4" cy="12" r="1"/></svg> OSYAM NFC</span>
+</header>
+<main class="shell">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-glimmer" aria-hidden="true"></div>
+    <div class="brand-plaque"><img src="logo.png" alt="Murat Dilli Nakliyat logosu"></div>
+    <div><p class="eyebrow">Dijital ödeme noktası</p><h1 id="page-title">Murat Dilli Nakliyat</h1><div class="pay-types"><span>HAVALE</span><span>EFT</span><span>FAST</span></div></div>
+  </section>
+  <section aria-labelledby="accounts-title">
+    <div class="section-head"><div><p class="kicker">Ödeme bilgileri</p><h2 id="accounts-title">Banka hesapları</h2></div><span class="count">02 / HESAP</span></div>
+    <div class="accounts">
+    <article class="account garanti" data-account="acc-1" data-bank="Garanti BBVA" data-recipient="MURAT DİLLİ" data-iban="TR100006200010100006812540">
+      <div class="bank-top"><div class="bank-symbol"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5v2H3zM5 12v5m5-5v5m4-5v5m5-5v5M3 20h18"/></svg></div><div class="bank-name"><h3>Garanti BBVA</h3><span>EFT kodu · 00062</span></div><span class="index">01</span></div>
+      <div class="fields">
+        <div class="field recipient-field"><div class="field-label">ALICI ADI SOYADI</div><p class="recipient full-name"><span class="given-name">MURAT</span> <span class="surname">DİLLİ</span></p><button class="btn secondary" type="button" data-action="name"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>İsmi kopyala</span></button></div>
+        <div class="field iban-field"><div class="field-label">IBAN NUMARASI</div><p class="iban" aria-label="TR100006200010100006812540"><span>TR10</span> <span>0006</span> <span>2000</span> <span>1010</span> <span>0006</span> <span>8125</span> <span>40</span></p><button class="btn primary" type="button" data-action="iban"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>IBAN kopyala</span></button></div>
+      </div>
+      <div class="actions"><button class="quick" type="button" data-action="qr"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h4m-7 4v-4m7-3v3m-4 4h4"/></svg><span>QR kodu</span></button><button class="quick" type="button" data-action="all"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Tüm bilgileri kopyala</span></button></div>
+      <template class="qr-template"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="IBAN QR kodu"><path fill="#fff" d="M0 0h33v33H0z"/><path fill="#111" d="M4 4h1v1h-1z M5 4h1v1h-1z M6 4h1v1h-1z M7 4h1v1h-1z M8 4h1v1h-1z M9 4h1v1h-1z M10 4h1v1h-1z M12 4h1v1h-1z M13 4h1v1h-1z M14 4h1v1h-1z M15 4h1v1h-1z M16 4h1v1h-1z M18 4h1v1h-1z M22 4h1v1h-1z M23 4h1v1h-1z M24 4h1v1h-1z M25 4h1v1h-1z M26 4h1v1h-1z M27 4h1v1h-1z M28 4h1v1h-1z M4 5h1v1h-1z M10 5h1v1h-1z M12 5h1v1h-1z M13 5h1v1h-1z M17 5h1v1h-1z M22 5h1v1h-1z M28 5h1v1h-1z M4 6h1v1h-1z M6 6h1v1h-1z M7 6h1v1h-1z M8 6h1v1h-1z M10 6h1v1h-1z M12 6h1v1h-1z M13 6h1v1h-1z M15 6h1v1h-1z M19 6h1v1h-1z M22 6h1v1h-1z M24 6h1v1h-1z M25 6h1v1h-1z M26 6h1v1h-1z M28 6h1v1h-1z M4 7h1v1h-1z M6 7h1v1h-1z M7 7h1v1h-1z M8 7h1v1h-1z M10 7h1v1h-1z M12 7h1v1h-1z M17 7h1v1h-1z M20 7h1v1h-1z M22 7h1v1h-1z M24 7h1v1h-1z M25 7h1v1h-1z M26 7h1v1h-1z M28 7h1v1h-1z M4 8h1v1h-1z M6 8h1v1h-1z M7 8h1v1h-1z M8 8h1v1h-1z M10 8h1v1h-1z M12 8h1v1h-1z M13 8h1v1h-1z M14 8h1v1h-1z M16 8h1v1h-1z M17 8h1v1h-1z M20 8h1v1h-1z M22 8h1v1h-1z M24 8h1v1h-1z M25 8h1v1h-1z M26 8h1v1h-1z M28 8h1v1h-1z M4 9h1v1h-1z M10 9h1v1h-1z M14 9h1v1h-1z M15 9h1v1h-1z M18 9h1v1h-1z M19 9h1v1h-1z M20 9h1v1h-1z M22 9h1v1h-1z M28 9h1v1h-1z M4 10h1v1h-1z M5 10h1v1h-1z M6 10h1v1h-1z M7 10h1v1h-1z M8 10h1v1h-1z M9 10h1v1h-1z M10 10h1v1h-1z M12 10h1v1h-1z M14 10h1v1h-1z M16 10h1v1h-1z M18 10h1v1h-1z M20 10h1v1h-1z M22 10h1v1h-1z M23 10h1v1h-1z M24 10h1v1h-1z M25 10h1v1h-1z M26 10h1v1h-1z M27 10h1v1h-1z M28 10h1v1h-1z M12 11h1v1h-1z M15 11h1v1h-1z M16 11h1v1h-1z M19 11h1v1h-1z M5 12h1v1h-1z M6 12h1v1h-1z M8 12h1v1h-1z M10 12h1v1h-1z M11 12h1v1h-1z M20 12h1v1h-1z M22 12h1v1h-1z M24 12h1v1h-1z M25 12h1v1h-1z M26 12h1v1h-1z M27 12h1v1h-1z M28 12h1v1h-1z M4 13h1v1h-1z M7 13h1v1h-1z M8 13h1v1h-1z M11 13h1v1h-1z M13 13h1v1h-1z M14 13h1v1h-1z M17 13h1v1h-1z M19 13h1v1h-1z M20 13h1v1h-1z M22 13h1v1h-1z M27 13h1v1h-1z M4 14h1v1h-1z M10 14h1v1h-1z M11 14h1v1h-1z M12 14h1v1h-1z M16 14h1v1h-1z M18 14h1v1h-1z M19 14h1v1h-1z M20 14h1v1h-1z M21 14h1v1h-1z M22 14h1v1h-1z M24 14h1v1h-1z M28 14h1v1h-1z M4 15h1v1h-1z M5 15h1v1h-1z M7 15h1v1h-1z M11 15h1v1h-1z M12 15h1v1h-1z M13 15h1v1h-1z M14 15h1v1h-1z M16 15h1v1h-1z M17 15h1v1h-1z M18 15h1v1h-1z M20 15h1v1h-1z M23 15h1v1h-1z M25 15h1v1h-1z M6 16h1v1h-1z M8 16h1v1h-1z M10 16h1v1h-1z M11 16h1v1h-1z M14 16h1v1h-1z M15 16h1v1h-1z M18 16h1v1h-1z M19 16h1v1h-1z M20 16h1v1h-1z M22 16h1v1h-1z M24 16h1v1h-1z M28 16h1v1h-1z M5 17h1v1h-1z M11 17h1v1h-1z M13 17h1v1h-1z M14 17h1v1h-1z M15 17h1v1h-1z M17 17h1v1h-1z M18 17h1v1h-1z M19 17h1v1h-1z M21 17h1v1h-1z M23 17h1v1h-1z M24 17h1v1h-1z M27 17h1v1h-1z M4 18h1v1h-1z M6 18h1v1h-1z M7 18h1v1h-1z M8 18h1v1h-1z M9 18h1v1h-1z M10 18h1v1h-1z M11 18h1v1h-1z M12 18h1v1h-1z M13 18h1v1h-1z M17 18h1v1h-1z M20 18h1v1h-1z M22 18h1v1h-1z M23 18h1v1h-1z M26 18h1v1h-1z M27 18h1v1h-1z M28 18h1v1h-1z M5 19h1v1h-1z M7 19h1v1h-1z M8 19h1v1h-1z M11 19h1v1h-1z M12 19h1v1h-1z M13 19h1v1h-1z M16 19h1v1h-1z M17 19h1v1h-1z M18 19h1v1h-1z M19 19h1v1h-1z M21 19h1v1h-1z M26 19h1v1h-1z M28 19h1v1h-1z M4 20h1v1h-1z M7 20h1v1h-1z M9 20h1v1h-1z M10 20h1v1h-1z M13 20h1v1h-1z M14 20h1v1h-1z M16 20h1v1h-1z M17 20h1v1h-1z M20 20h1v1h-1z M21 20h1v1h-1z M22 20h1v1h-1z M23 20h1v1h-1z M24 20h1v1h-1z M28 20h1v1h-1z M12 21h1v1h-1z M13 21h1v1h-1z M15 21h1v1h-1z M17 21h1v1h-1z M18 21h1v1h-1z M19 21h1v1h-1z M20 21h1v1h-1z M24 21h1v1h-1z M25 21h1v1h-1z M4 22h1v1h-1z M5 22h1v1h-1z M6 22h1v1h-1z M7 22h1v1h-1z M8 22h1v1h-1z M9 22h1v1h-1z M10 22h1v1h-1z M12 22h1v1h-1z M16 22h1v1h-1z M20 22h1v1h-1z M22 22h1v1h-1z M24 22h1v1h-1z M26 22h1v1h-1z M27 22h1v1h-1z M28 22h1v1h-1z M4 23h1v1h-1z M10 23h1v1h-1z M13 23h1v1h-1z M14 23h1v1h-1z M15 23h1v1h-1z M19 23h1v1h-1z M20 23h1v1h-1z M24 23h1v1h-1z M25 23h1v1h-1z M4 24h1v1h-1z M6 24h1v1h-1z M7 24h1v1h-1z M8 24h1v1h-1z M10 24h1v1h-1z M12 24h1v1h-1z M19 24h1v1h-1z M20 24h1v1h-1z M21 24h1v1h-1z M22 24h1v1h-1z M23 24h1v1h-1z M24 24h1v1h-1z M26 24h1v1h-1z M28 24h1v1h-1z M4 25h1v1h-1z M6 25h1v1h-1z M7 25h1v1h-1z M8 25h1v1h-1z M10 25h1v1h-1z M15 25h1v1h-1z M16 25h1v1h-1z M19 25h1v1h-1z M20 25h1v1h-1z M22 25h1v1h-1z M23 25h1v1h-1z M24 25h1v1h-1z M27 25h1v1h-1z M4 26h1v1h-1z M6 26h1v1h-1z M7 26h1v1h-1z M8 26h1v1h-1z M10 26h1v1h-1z M12 26h1v1h-1z M14 26h1v1h-1z M15 26h1v1h-1z M16 26h1v1h-1z M17 26h1v1h-1z M19 26h1v1h-1z M20 26h1v1h-1z M21 26h1v1h-1z M22 26h1v1h-1z M24 26h1v1h-1z M25 26h1v1h-1z M26 26h1v1h-1z M28 26h1v1h-1z M4 27h1v1h-1z M10 27h1v1h-1z M12 27h1v1h-1z M13 27h1v1h-1z M14 27h1v1h-1z M16 27h1v1h-1z M17 27h1v1h-1z M19 27h1v1h-1z M22 27h1v1h-1z M23 27h1v1h-1z M26 27h1v1h-1z M27 27h1v1h-1z M28 27h1v1h-1z M4 28h1v1h-1z M5 28h1v1h-1z M6 28h1v1h-1z M7 28h1v1h-1z M8 28h1v1h-1z M9 28h1v1h-1z M10 28h1v1h-1z M20 28h1v1h-1z M23 28h1v1h-1z M24 28h1v1h-1z M25 28h1v1h-1z M28 28h1v1h-1z"/></svg></template>
+    </article>
+    <article class="account finans" data-account="acc-2" data-bank="QNB Finansbank" data-recipient="MURAT DİLLİ" data-iban="TR430011100000000109166250">
+      <div class="bank-top"><div class="bank-symbol"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-5 9 5v2H3zM5 12v5m5-5v5m4-5v5m5-5v5M3 20h18"/></svg></div><div class="bank-name"><h3>QNB Finansbank</h3><span>EFT kodu · 00111</span></div><span class="index">02</span></div>
+      <div class="fields">
+        <div class="field recipient-field"><div class="field-label">ALICI ADI SOYADI</div><p class="recipient full-name"><span class="given-name">MURAT</span> <span class="surname">DİLLİ</span></p><button class="btn secondary" type="button" data-action="name"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>İsmi kopyala</span></button></div>
+        <div class="field iban-field"><div class="field-label">IBAN NUMARASI</div><p class="iban" aria-label="TR430011100000000109166250"><span>TR43</span> <span>0011</span> <span>1000</span> <span>0000</span> <span>0109</span> <span>1662</span> <span>50</span></p><button class="btn primary" type="button" data-action="iban"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>IBAN kopyala</span></button></div>
+      </div>
+      <div class="actions"><button class="quick" type="button" data-action="qr"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h4m-7 4v-4m7-3v3m-4 4h4"/></svg><span>QR kodu</span></button><button class="quick" type="button" data-action="all"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Tüm bilgileri kopyala</span></button></div>
+      <template class="qr-template"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" aria-label="IBAN QR kodu"><path fill="#fff" d="M0 0h33v33H0z"/><path fill="#111" d="M4 4h1v1h-1z M5 4h1v1h-1z M6 4h1v1h-1z M7 4h1v1h-1z M8 4h1v1h-1z M9 4h1v1h-1z M10 4h1v1h-1z M12 4h1v1h-1z M15 4h1v1h-1z M16 4h1v1h-1z M18 4h1v1h-1z M22 4h1v1h-1z M23 4h1v1h-1z M24 4h1v1h-1z M25 4h1v1h-1z M26 4h1v1h-1z M27 4h1v1h-1z M28 4h1v1h-1z M4 5h1v1h-1z M10 5h1v1h-1z M13 5h1v1h-1z M14 5h1v1h-1z M15 5h1v1h-1z M20 5h1v1h-1z M22 5h1v1h-1z M28 5h1v1h-1z M4 6h1v1h-1z M6 6h1v1h-1z M7 6h1v1h-1z M8 6h1v1h-1z M10 6h1v1h-1z M12 6h1v1h-1z M15 6h1v1h-1z M18 6h1v1h-1z M19 6h1v1h-1z M22 6h1v1h-1z M24 6h1v1h-1z M25 6h1v1h-1z M26 6h1v1h-1z M28 6h1v1h-1z M4 7h1v1h-1z M6 7h1v1h-1z M7 7h1v1h-1z M8 7h1v1h-1z M10 7h1v1h-1z M12 7h1v1h-1z M17 7h1v1h-1z M20 7h1v1h-1z M22 7h1v1h-1z M24 7h1v1h-1z M25 7h1v1h-1z M26 7h1v1h-1z M28 7h1v1h-1z M4 8h1v1h-1z M6 8h1v1h-1z M7 8h1v1h-1z M8 8h1v1h-1z M10 8h1v1h-1z M13 8h1v1h-1z M14 8h1v1h-1z M15 8h1v1h-1z M22 8h1v1h-1z M24 8h1v1h-1z M25 8h1v1h-1z M26 8h1v1h-1z M28 8h1v1h-1z M4 9h1v1h-1z M10 9h1v1h-1z M12 9h1v1h-1z M19 9h1v1h-1z M20 9h1v1h-1z M22 9h1v1h-1z M28 9h1v1h-1z M4 10h1v1h-1z M5 10h1v1h-1z M6 10h1v1h-1z M7 10h1v1h-1z M8 10h1v1h-1z M9 10h1v1h-1z M10 10h1v1h-1z M12 10h1v1h-1z M14 10h1v1h-1z M16 10h1v1h-1z M18 10h1v1h-1z M20 10h1v1h-1z M22 10h1v1h-1z M23 10h1v1h-1z M24 10h1v1h-1z M25 10h1v1h-1z M26 10h1v1h-1z M27 10h1v1h-1z M28 10h1v1h-1z M12 11h1v1h-1z M13 11h1v1h-1z M14 11h1v1h-1z M17 11h1v1h-1z M19 11h1v1h-1z M20 11h1v1h-1z M5 12h1v1h-1z M7 12h1v1h-1z M9 12h1v1h-1z M10 12h1v1h-1z M11 12h1v1h-1z M12 12h1v1h-1z M14 12h1v1h-1z M16 12h1v1h-1z M18 12h1v1h-1z M20 12h1v1h-1z M21 12h1v1h-1z M22 12h1v1h-1z M23 12h1v1h-1z M25 12h1v1h-1z M26 12h1v1h-1z M28 12h1v1h-1z M5 13h1v1h-1z M7 13h1v1h-1z M11 13h1v1h-1z M15 13h1v1h-1z M17 13h1v1h-1z M19 13h1v1h-1z M20 13h1v1h-1z M27 13h1v1h-1z M5 14h1v1h-1z M6 14h1v1h-1z M10 14h1v1h-1z M11 14h1v1h-1z M14 14h1v1h-1z M15 14h1v1h-1z M16 14h1v1h-1z M17 14h1v1h-1z M18 14h1v1h-1z M19 14h1v1h-1z M23 14h1v1h-1z M26 14h1v1h-1z M28 14h1v1h-1z M5 15h1v1h-1z M6 15h1v1h-1z M11 15h1v1h-1z M12 15h1v1h-1z M16 15h1v1h-1z M17 15h1v1h-1z M20 15h1v1h-1z M21 15h1v1h-1z M22 15h1v1h-1z M24 15h1v1h-1z M25 15h1v1h-1z M27 15h1v1h-1z M8 16h1v1h-1z M10 16h1v1h-1z M14 16h1v1h-1z M16 16h1v1h-1z M18 16h1v1h-1z M19 16h1v1h-1z M20 16h1v1h-1z M21 16h1v1h-1z M28 16h1v1h-1z M5 17h1v1h-1z M7 17h1v1h-1z M9 17h1v1h-1z M14 17h1v1h-1z M17 17h1v1h-1z M18 17h1v1h-1z M19 17h1v1h-1z M20 17h1v1h-1z M21 17h1v1h-1z M24 17h1v1h-1z M26 17h1v1h-1z M27 17h1v1h-1z M4 18h1v1h-1z M6 18h1v1h-1z M9 18h1v1h-1z M10 18h1v1h-1z M11 18h1v1h-1z M12 18h1v1h-1z M14 18h1v1h-1z M15 18h1v1h-1z M16 18h1v1h-1z M18 18h1v1h-1z M20 18h1v1h-1z M21 18h1v1h-1z M22 18h1v1h-1z M24 18h1v1h-1z M26 18h1v1h-1z M28 18h1v1h-1z M5 19h1v1h-1z M6 19h1v1h-1z M7 19h1v1h-1z M13 19h1v1h-1z M15 19h1v1h-1z M17 19h1v1h-1z M18 19h1v1h-1z M19 19h1v1h-1z M23 19h1v1h-1z M26 19h1v1h-1z M28 19h1v1h-1z M4 20h1v1h-1z M5 20h1v1h-1z M6 20h1v1h-1z M7 20h1v1h-1z M9 20h1v1h-1z M10 20h1v1h-1z M11 20h1v1h-1z M13 20h1v1h-1z M14 20h1v1h-1z M15 20h1v1h-1z M20 20h1v1h-1z M21 20h1v1h-1z M22 20h1v1h-1z M23 20h1v1h-1z M24 20h1v1h-1z M26 20h1v1h-1z M28 20h1v1h-1z M12 21h1v1h-1z M13 21h1v1h-1z M17 21h1v1h-1z M19 21h1v1h-1z M20 21h1v1h-1z M24 21h1v1h-1z M25 21h1v1h-1z M27 21h1v1h-1z M4 22h1v1h-1z M5 22h1v1h-1z M6 22h1v1h-1z M7 22h1v1h-1z M8 22h1v1h-1z M9 22h1v1h-1z M10 22h1v1h-1z M12 22h1v1h-1z M13 22h1v1h-1z M14 22h1v1h-1z M16 22h1v1h-1z M17 22h1v1h-1z M20 22h1v1h-1z M22 22h1v1h-1z M24 22h1v1h-1z M26 22h1v1h-1z M27 22h1v1h-1z M28 22h1v1h-1z M4 23h1v1h-1z M10 23h1v1h-1z M12 23h1v1h-1z M13 23h1v1h-1z M14 23h1v1h-1z M15 23h1v1h-1z M16 23h1v1h-1z M20 23h1v1h-1z M24 23h1v1h-1z M25 23h1v1h-1z M26 23h1v1h-1z M4 24h1v1h-1z M6 24h1v1h-1z M7 24h1v1h-1z M8 24h1v1h-1z M10 24h1v1h-1z M15 24h1v1h-1z M16 24h1v1h-1z M17 24h1v1h-1z M20 24h1v1h-1z M21 24h1v1h-1z M22 24h1v1h-1z M23 24h1v1h-1z M24 24h1v1h-1z M26 24h1v1h-1z M27 24h1v1h-1z M28 24h1v1h-1z M4 25h1v1h-1z M6 25h1v1h-1z M7 25h1v1h-1z M8 25h1v1h-1z M10 25h1v1h-1z M12 25h1v1h-1z M19 25h1v1h-1z M21 25h1v1h-1z M23 25h1v1h-1z M27 25h1v1h-1z M4 26h1v1h-1z M6 26h1v1h-1z M7 26h1v1h-1z M8 26h1v1h-1z M10 26h1v1h-1z M16 26h1v1h-1z M17 26h1v1h-1z M18 26h1v1h-1z M21 26h1v1h-1z M23 26h1v1h-1z M24 26h1v1h-1z M28 26h1v1h-1z M4 27h1v1h-1z M10 27h1v1h-1z M12 27h1v1h-1z M14 27h1v1h-1z M15 27h1v1h-1z M18 27h1v1h-1z M19 27h1v1h-1z M24 27h1v1h-1z M25 27h1v1h-1z M28 27h1v1h-1z M4 28h1v1h-1z M5 28h1v1h-1z M6 28h1v1h-1z M7 28h1v1h-1z M8 28h1v1h-1z M9 28h1v1h-1z M10 28h1v1h-1z M17 28h1v1h-1z M20 28h1v1h-1z M21 28h1v1h-1z M22 28h1v1h-1z M26 28h1v1h-1z M28 28h1v1h-1z"/></svg></template>
+    </article></div>
+  </section>
+  <aside class="guide"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><p><strong>Ödeme yapmadan önce kontrol edin.</strong> IBAN boşluksuz kopyalanır. Bankanızdaki alıcı adı ve hesap numarasını doğruladıktan sonra transferinizi tamamlayın.</p></aside>
+</main>
+<footer class="shell"><div class="footer-inner"><div><p><strong>© 2026 Murat Dilli Nakliyat</strong>OSYAM NFC ile dijital ödeme deneyimi</p></div><div class="footer-mark">OSYAM Teknoloji &amp; Tasarım</div></div></footer>
+<dialog id="qr-dialog" aria-labelledby="qr-title">
+  <div class="dialog-top"><span class="dialog-bank" id="qr-bank"></span><button type="button" class="close" aria-label="QR kodu kapat"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+  <h2 id="qr-title">IBAN QR kodu</h2>
+  <p class="recipient" id="qr-name"></p><p class="dialog-description">QR kod yalnızca IBAN numarasını içerir. Uyumlu QR okuyucuyla okutabilirsiniz.</p>
+  <div class="qr-wrap" id="qr-image"></div><p class="dialog-iban" id="qr-iban"></p><button class="btn primary" type="button" id="qr-copy"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>IBAN kopyala</span></button>
+</dialog>
+<div id="toast" role="status" aria-live="polite"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg><span></span></div>
+<script>
+(() => {
+  const toast=document.querySelector('#toast');
+  const dialog=document.querySelector('#qr-dialog');
+  let toastTimer, activeAccount, trigger;
+  function showToast(message){
+    toast.querySelector('span').textContent=message;
+    toast.classList.add('visible');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>toast.classList.remove('visible'),2700);
+  }
+  async function copy(text,button,message){
+    let ok=false;
+    try{if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(text);ok=true;}}catch{}
+    if(!ok){
+      const input=document.createElement('textarea');
+      input.value=text;input.readOnly=true;input.style.cssText='position:fixed;left:-9999px;top:0;font-size:16px';
+      (dialog.open?dialog:document.body).append(input);input.select();input.setSelectionRange(0,text.length);
+      try{ok=document.execCommand('copy');}catch{}
+      input.remove();button?.focus();
+    }
+    if(!ok){showToast('Kopyalanamadı. Bilgiyi seçip elle kopyalayın.');return;}
+    showToast(message);
+    if(button){
+      const label=button.querySelector('span');
+      if(!button.dataset.originalLabel)button.dataset.originalLabel=label.textContent;
+      label.textContent='Kopyalandı';
+      button.classList.add('is-copied');
+      clearTimeout(button.copyTimer);button.copyTimer=setTimeout(()=>{label.textContent=button.dataset.originalLabel;button.classList.remove('is-copied');},1800);
+    }
+  }
+  function openQR(card,button){
+    activeAccount=card;trigger=button;
+    document.querySelector('#qr-bank').textContent=card.dataset.bank;
+    document.querySelector('#qr-name').textContent=card.dataset.recipient;
+    document.querySelector('#qr-iban').textContent=card.dataset.iban.match(/.{1,4}/g).join(' ');
+    document.querySelector('#qr-image').replaceChildren(card.querySelector('.qr-template').content.cloneNode(true));
+    dialog.showModal();dialog.querySelector('.close').focus();
+  }
+  document.querySelector('.accounts').addEventListener('click',event=>{
+    const button=event.target.closest('button[data-action]');if(!button)return;
+    const card=button.closest('.account'),d=card.dataset;
+    switch(button.dataset.action){
+      case 'name':copy(d.recipient,button,'Alıcı adı kopyalandı');break;
+      case 'iban':copy(d.iban,button,'IBAN boşluksuz kopyalandı');break;
+      case 'all':copy('Murat Dilli Nakliyat Ödeme Bilgileri\nBanka: '+d.bank+'\nAlıcı: '+d.recipient+'\nIBAN: '+d.iban,button,'Tüm bilgiler kopyalandı');break;
+      case 'qr':openQR(card,button);break;
+    }
+  });
+  dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+  dialog.addEventListener('close',()=>{trigger?.focus();activeAccount=null;});
+  document.querySelector('#qr-copy').addEventListener('click',event=>{if(activeAccount)copy(activeAccount.dataset.iban,event.currentTarget,'IBAN boşluksuz kopyalandı');});
+})();
+</script>
+</body>
+</html>
